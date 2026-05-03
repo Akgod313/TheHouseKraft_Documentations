@@ -28,8 +28,12 @@ const What_can_you_do_in_the_app: React.FC = () => {
             <li>Visualise room redesigns using Rekraft — the AI image generator</li>
             <li>Browse inspiration galleries and curated design resources</li>
             <li>Raise warranty requests and manage support tickets</li>
+            <div className="pagination_group">
+                  <button onClick={handleNext} className="NextPageButton">
+                    Next Page
+                  </button>
+                </div>
           </ul>
-          <button onClick={handleNext} className="NextPageButton">Next Page</button>
         </main>
       </div>
     </>
